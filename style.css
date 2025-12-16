@@ -1,0 +1,10 @@
+body {
+  width: 300px;
+  font-family: Arial, sans-serif;
+  padding: 10px;
+}
+
+#result {
+  font-size: 16px;
+  font-weight: bold;
+}
